@@ -11,16 +11,15 @@
   </style>
 </head>
 <body>
-
   <div class="container container-custom">
     <div class="card p-4 shadow-lg rounded bg-white">
       <h2>Últimos Movimientos</h2>
       <p class="text-muted">Historial reciente de tu cuenta</p>
-      
+
       <div class="alert alert-secondary py-2 my-3 text-center">
         Saldo en cuenta: <strong id="transactionBalance" class="text-success">$0</strong>
       </div>
-      
+
       <ul class="list-group mb-4">
         <li class="list-group-item d-flex justify-content-between align-items-center">
           Compra en línea (Tienda)
@@ -35,22 +34,11 @@
           <span class="badge badge-success badge-pill">+$7,575.00</span>
         </li>
       </ul>
-      
+
       <a href="menu.html" class="btn btn-secondary btn-block">Volver al Menú Principal</a>
     </div>
   </div>
 
-  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-
-  <script>
-    $(document).ready(function() {
-      // Leemos el saldo real acumulado en localStorage
-      let currentBalance = parseFloat(localStorage.getItem('walletBalance')) || 60000;
-      
-      // Lo inyectamos en el elemento correspondiente
-      $('#transactionBalance').text('$' + currentBalance.toLocaleString('es-CL'));
-    });
-  </script>
-
+  <script src="script.js"></script>
 </body>
 </html>
